@@ -1,0 +1,23 @@
+Mexveng
+Dev Stage | Dev Log ###
+dd-mm-yyyy
+
+---
+
+OVERVIEW
+This log covers the progress made so far on the game since initial devleopment, any known issues and what's planned next.
+
+---
+
+PROGRESS
+- What was built or changed
+
+---
+
+ISSUES
+- Known bugs or blockers
+
+---
+
+NEXT
+- What's planned for the next session

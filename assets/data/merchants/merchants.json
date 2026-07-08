@@ -1,0 +1,10 @@
+[
+  {
+    "merchantId": "market_general_1",
+    "stock": [
+      {"itemId": "1", "buyPrice": 8, "sellMultiplier": 0.5},
+      {"itemId": "2", "buyPrice": 6, "sellMultiplier": 0.5},
+      {"itemId": "3", "buyPrice": 2, "sellMultiplier": 0.6}
+    ]
+  }
+]

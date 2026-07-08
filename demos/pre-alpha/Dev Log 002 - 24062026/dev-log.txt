@@ -1,0 +1,23 @@
+Mexveng
+Pre-Alpha | Dev Log 002
+24-06-2026
+
+---
+
+OVERVIEW
+This log covers the progress made so far on the game since initial devleopment, any known issues and what's planned next.
+
+---
+
+PROGRESS
+- Dialogue is now rendered on the screen allowing user input and displaying any follow-up dialogue.
+
+---
+
+ISSUES
+None at this stage
+
+---
+
+NEXT
+- What's planned for the next session

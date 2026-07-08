@@ -1,0 +1,32 @@
+[
+  {
+    "spritePath": "temp",
+    "id": "1",
+    "name": "Iron Sword",
+    "description": "A sword made of iron",
+    "category": "WEAPON",
+    "damage": 5,
+    "defence": 1,
+    "value": 5
+  },
+  {
+    "spritePath": "temp",
+    "id": "2",
+    "name": "Leather Chestplate",
+    "description": "A chestplate made of leather",
+    "category": "ARMOUR",
+    "damage": 0,
+    "defence": 12,
+    "value": 3
+  },
+  {
+    "spritePath": "temp",
+    "id": "3",
+    "name": "Steak",
+    "description": "A cooked piece of steak",
+    "category": "CONSUMABLE",
+    "damage": 0,
+    "defence": 0,
+    "value": 1    
+  }
+]

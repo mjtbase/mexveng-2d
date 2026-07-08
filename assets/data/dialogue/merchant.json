@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "speaker": "Merchant",
+      "text": "What would you like to trade?",
+      "responses": [
+        {"text": "I have some diamonds for sale.","next": "trade"},
+        {"text": "Nothing!","next": "leave"}
+      ]
+    },
+    {
+      "id": "trade",
+      "speaker": "Merchant",
+      "text": "Oooooh. Shiny!",
+      "responses":[]
+    },
+    {
+      "id":"leave",
+      "speaker":"Merchant",
+      "text": "Bye!",
+      "responses":[]
+    }
+  ]
+}

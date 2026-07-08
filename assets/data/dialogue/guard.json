@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "speaker": "Guard",
+      "text": "Halt. State your business.",
+      "responses": [
+        {"text": "Just passing through.","next": "passing"},
+        {"text": "None of your concern.","next": "rude"}
+      ]
+    },
+    {
+      "id": "passing",
+      "speaker": "Guard",
+      "text": "Very well. Move along",
+      "responses":[]
+    },
+    {
+      "id":"rude",
+      "speaker":"Guard",
+      "text": "Watch your tongue, stranger.",
+      "responses":[]
+    }
+  ]
+}

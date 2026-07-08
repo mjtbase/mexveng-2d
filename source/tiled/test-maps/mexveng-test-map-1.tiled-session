@@ -1,0 +1,118 @@
+{
+    "activeFile": "F:/Software Development/GitHub/repositories/mexveng-2d/assets/maps/caldaris.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/maps/caldaris.tmx": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 0.125,
+            "selectedLayer": 6,
+            "viewCenter": {
+                "x": 3116,
+                "y": 3144
+            }
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/maps/test-interior.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 1,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 316.5,
+                "y": 343
+            }
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/maps/test-map-1.tmx": {
+            "scale": 2,
+            "selectedLayer": 3,
+            "viewCenter": {
+                "x": 159.25,
+                "y": 141.5
+            }
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/sprites/player/TX Player.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Plant with Shadow.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Plant.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Props with Shadow.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Shadow Plant.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Shadow.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Struct.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Tileset Wall.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/terrain/multi-tiles/Mixel/Mixel Ground.tsx": {
+            "scaleInDock": 1.5,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/terrain/multi-tiles/TX/TX-Grass.tsx": {
+            "scaleInDock": 0.75,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/terrain/multi-tiles/TX/TX-Stone.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/terrain/multi-tiles/tileset-1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "tileset-1.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.externalTilesetPath": "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/terrain/multi-tiles/Mixel",
+    "last.imagePath": "C:/Users/Rhys/Downloads/Top-Down RPG 32x32 by Mixel v1.7/Top-Down RPG 32x32 by Mixel v1.7/Nature v1.5",
+    "map.height": 20,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 20,
+    "openFiles": [
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/maps/test-interior.tmx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/maps/caldaris.tmx"
+    ],
+    "project": "mexveng-test-map-1.tiled-project",
+    "property.type": "string",
+    "recentFiles": [
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/maps/test-interior.tmx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/maps/caldaris.tmx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/terrain/multi-tiles/Mixel/Mixel Ground.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Tileset Wall.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Struct.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Shadow.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Shadow Plant.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Props with Shadow.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/sprites/player/TX Player.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Plant.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/objects/TX Plant with Shadow.tsx",
+        "F:/Software Development/GitHub/repositories/mexveng-2d/assets/tilesets/terrain/multi-tiles/TX/TX-Stone.tsx"
+    ],
+    "tileset.lastUsedFilter": "Tiled tileset files (*.tsx *.xml)",
+    "tileset.lastUsedFormat": "tsx"
+}

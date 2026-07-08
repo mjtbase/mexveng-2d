@@ -1,0 +1,31 @@
+Mexveng
+Pre-Alpha | Dev Log 001
+24-06-2026
+
+---
+
+OVERVIEW
+This log covers the progress made so far on the game since initial devleopment, any known issues and what's planned next.
+
+---
+
+PROGRESS
+- World & Maps: Created the Caldaris map in tiled, imported into the game and tested object layers/entities
+- Player: User input, camera clamping
+- Game Screen: Rendering the game
+- World System: GameMap and MapLoader for data-driven map loading
+- Input Handler: It's own contained System
+- Interaction System: Player interaction with entities
+- Dialogue System: Handling dialogue between player and NPCs
+- NPCs: Creating, loading and interacting with NPCs
+- Documentation: Established conventions and a phased plan which has been updated with data-driven principle
+
+---
+
+ISSUES
+- None at this stage
+
+---
+
+NEXT
+- Dialogue UI
